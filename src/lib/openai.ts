@@ -2,7 +2,7 @@ import OpenAI from 'openai';
 import { ChatMessage, ChatContext } from '../types/chatbot';
 
 const openai = new OpenAI({
-  apiKey: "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", // Replace with your real API key
+  apiKey: import.meta.env.VITE_OPENAI_API_KEY || "", // Use environment variable, never commit secrets
   dangerouslyAllowBrowser: true // Note: Don't use this in production
 });
 
